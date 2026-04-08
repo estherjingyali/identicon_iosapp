@@ -1,5 +1,4 @@
-# IdenticonKit (GitHub-style Identicons)
-
+# IdenticonKit
 Generate GitHub-styled identicons from a string seed.
 
 ![Demo](output.gif)

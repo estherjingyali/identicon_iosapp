@@ -1,0 +1,2 @@
+#import "IdenticonRenderer.h"
+
